@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Inquiry | Siddhi Digital Studio by Puja</title>
+  <meta name="description" content="Inquire about Digital Invitations, Business Branding, Smart Digital Business Cards, AI Ad Videos, and Online Graphic Design Courses at Siddhi Digital.">
+  <style>
+    :root {
+      --sage: #8FA89B;
+      --sage-dark: #748f81;
+      --rose: #D2A5A9;
+      --cream: #F7F5F0;
+      --espresso: #3D3531;
+      --muted: #6e645f;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--espresso);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 18px;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 440px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(61, 53, 49, 0.08);
+      overflow: hidden;
+      border: 1px solid rgba(143, 168, 155, 0.25);
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--sage) 0%, var(--rose) 100%);
+      padding: 26px 20px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .brand-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .header h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .header p {
+      font-size: 13px;
+      opacity: 0.95;
+    }
+
+    .form-body {
+      padding: 24px 22px 26px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--espresso);
+    }
+
+    label span {
+      color: #c96a73;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #e2ddd7;
+      border-radius: 10px;
+      font-size: 15px;
+      color: var(--espresso);
+      background-color: #fdfcfb;
+      font-family: inherit;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--sage);
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(143, 168, 155, 0.18);
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      background-color: var(--sage);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 6px;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .submit-btn:hover {
+      background-color: var(--sage-dark);
+    }
+
+    .submit-btn:active {
+      transform: scale(0.99);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 14px 20px 18px;
+      border-top: 1px solid #f0ece6;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .footer a {
+      color: var(--espresso);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .status-msg {
+      display: none;
+      text-align: center;
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-top: 14px;
+      background-color: #eef5f1;
+      color: #2f5e46;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="header">
+      <div class="brand-badge">Siddhi Digital Studio by Puja</div>
+      <h1>Quick Inquiry Form</h1>
+      <p>Share your requirement & connect directly on WhatsApp</p>
+    </div>
+
+    <div class="form-body">
+      <form id="siddhiForm">
+        <!-- Replace YOUR_WEB3FORMS_ACCESS_KEY with your key from web3forms.com -->
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="New Inquiry - Siddhi Digital">
+        <input type="hidden" name="from_name" value="Siddhi Digital Quick Form">
+
+        <div class="form-group">
+          <label for="name">Your Full Name <span>*</span></label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">WhatsApp / Mobile Number <span>*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" pattern="[0-9]{10}" maxlength="10" required>
+        </div>
+
+        <div class="form-group">
+          <label for="city">City / Location</label>
+          <input type="text" id="city" name="city" placeholder="e.g. Kolhapur, Pune, Mumbai">
+        </div>
+
+        <div class="form-group">
+          <label for="service">What are you looking for? <span>*</span></label>
+          <select id="service" name="service" required>
+            <option value="">-- Select Service or Course --</option>
+            <option value="Digital Invitation Video / Card">Digital Invitation Video / Card</option>
+            <option value="AI Promotional Ad Video">AI Promotional Business Ad Video</option>
+            <option value="Logo & Business Branding">Logo Design & Branding Package</option>
+            <option value="Smart Digital Business Card / Website">Smart Digital Business Card / Website</option>
+            <option value="Social Media Posters / Flyers">Social Media Posters & Festive Creatives</option>
+            <option value="Graphic Design Starter Course">Graphic Design Starter Course (Online)</option>
+            <option value="Other Custom Design">Other Custom Design Requirement</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="details">Event Date / Project Details (Optional)</label>
+          <textarea id="details" name="details" rows="3" placeholder="Tell us briefly about your event or business..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">Submit & Continue to WhatsApp</button>
+        <div class="status-msg" id="statusMsg">Thank you! Redirecting to WhatsApp...</div>
+      </form>
+    </div>
+
+    <div class="footer">
+      <p>📍 Kolhapur | 🌐 <a href="https://siddhidigitalinvite.in/" target="_blank">siddhidigitalinvite.in</a> | 📸 <a href="https://instagram.com/siddhidigital1" target="_blank">@siddhidigital1</a></p>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('siddhiForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusMsg = document.getElementById('statusMsg');
+
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const city = document.getElementById('city').value.trim() || 'Not specified';
+      const service = document.getElementById('service').value;
+      const details = document.getElementById('details').value.trim() || 'None';
+
+      const formData = new FormData(form);
+
+      // Send email copy via Web3Forms (if key is configured)
+      try {
+        if (formData.get('access_key') !== 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: formData
+          });
+        }
+      } catch (err) {
+        console.log('Email notification skipped or offline');
+      }
+
+      statusMsg.style.display = 'block';
+
+      // Build formatted WhatsApp message for Siddhi Digital (9970279238)
+      const waText =
+        `Hello Siddhi Digital! ✨ I just filled out your Quick Inquiry Form:\n\n` +
+        `👤 *Name:* ${name}\n` +
+        `📱 *Mobile:* ${phone}\n` +
+        `📍 *City:* ${city}\n` +
+        `🎨 *Interested In:* ${service}\n` +
+        `📝 *Details:* ${details}`;
+
+      const waUrl = `https://wa.me/919970279238?text=${encodeURIComponent(waText)}`;
+
+      setTimeout(() => {
+        window.location.href = waUrl;
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit & Continue to WhatsApp';
+      }, 700);
+    });
+  </script>
+
+</body>
+</html>
